@@ -2,8 +2,8 @@
   "programeles": [
     {
       "paketas": "lt.linas.konfrec",
-      "pavadinimas": "KonfRec",
-      "version_url": "https://raw.githubusercontent.com/proreal-tools/callhub-fleet/main/konfrec/version.json"
+      "pavadinimas": "Proreal",
+      "version_url": "https://raw.githubusercontent.com/proreal-tools/callhub-fleet/main/proreal/version.json"
     },
     {
       "paketas": "lt.linas.ntvaldymas",
